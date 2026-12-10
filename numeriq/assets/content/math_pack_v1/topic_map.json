@@ -1,0 +1,188 @@
+{
+  "packId": "math_pack_v1",
+  "nodes": [
+    {
+      "id": "PSK.NUM.COUNT.01",
+      "band": "prasekolah",
+      "strand": "number_sense",
+      "kspkHint": "early_numeracy_counting",
+      "title": { "en": "Counting friends", "ms": "Mengira rakan" },
+      "objective": {
+        "en": "Count sets to 10 with one-to-one correspondence.",
+        "ms": "Mengira set hingga 10 dengan kaitan satu-ke-satu."
+      },
+      "estimateMinutes": 5,
+      "prerequisites": [],
+      "lessonAsset": "lessons/PSK.NUM.COUNT.01.json",
+      "depth": "stub_interactive",
+      "glossary": [
+        { "ms": "kira", "en": "count" },
+        { "ms": "banyak", "en": "many" },
+        { "ms": "sama", "en": "same" },
+        { "ms": "lebih", "en": "more" },
+        { "ms": "kurang", "en": "less" }
+      ]
+    },
+    {
+      "id": "PSK.NUM.COMPARE.01",
+      "band": "prasekolah",
+      "strand": "number_sense",
+      "title": { "en": "More, less, same", "ms": "Lebih, kurang, sama" },
+      "objective": {
+        "en": "Compare small sets using more/less/same.",
+        "ms": "Bandingkan set kecil menggunakan lebih/kurang/sama."
+      },
+      "estimateMinutes": 4,
+      "prerequisites": ["PSK.NUM.COUNT.01"],
+      "lessonAsset": "lessons/PSK.NUM.COMPARE.01.json",
+      "depth": "stub"
+    },
+    {
+      "id": "P1.NUM.PV.01",
+      "band": "std1",
+      "strand": "numbers",
+      "kssrHint": "numbers_to_100_place_value",
+      "title": { "en": "Tens and ones", "ms": "Puluh dan unit" },
+      "objective": {
+        "en": "Read and build numbers to 100 with tens and ones.",
+        "ms": "Baca dan bina nombor hingga 100 dengan puluh dan unit."
+      },
+      "estimateMinutes": 6,
+      "prerequisites": [],
+      "lessonAsset": "lessons/P1.NUM.PV.01.json",
+      "depth": "stub"
+    },
+    {
+      "id": "P1.OPS.ADD.01",
+      "band": "std1",
+      "strand": "operations",
+      "title": { "en": "Add within 20", "ms": "Tambah dalam 20" },
+      "objective": {
+        "en": "Add within 20 using number bonds and stories.",
+        "ms": "Tambah dalam 20 menggunakan ikatan nombor dan cerita."
+      },
+      "estimateMinutes": 6,
+      "prerequisites": ["P1.NUM.PV.01"],
+      "lessonAsset": "lessons/P1.OPS.ADD.01.json",
+      "depth": "stub"
+    },
+    {
+      "id": "P1.MONEY.01",
+      "band": "std1",
+      "strand": "measurement",
+      "title": { "en": "Sen and ringgit intro", "ms": "Pengenalan sen dan ringgit" },
+      "objective": {
+        "en": "Recognise Malaysian coins and simple amounts.",
+        "ms": "Kenali syiling Malaysia dan jumlah mudah."
+      },
+      "estimateMinutes": 5,
+      "prerequisites": ["P1.OPS.ADD.01"],
+      "lessonAsset": "lessons/P1.MONEY.01.json",
+      "depth": "stub"
+    },
+    {
+      "id": "P2.NUM.1000.01",
+      "band": "std2",
+      "strand": "numbers",
+      "title": { "en": "Numbers to 1000", "ms": "Nombor hingga 1000" },
+      "objective": {
+        "en": "Read, write and order numbers to 1000.",
+        "ms": "Baca, tulis dan susun nombor hingga 1000."
+      },
+      "estimateMinutes": 6,
+      "prerequisites": [],
+      "lessonAsset": "lessons/P2.NUM.1000.01.json",
+      "depth": "stub"
+    },
+    {
+      "id": "P2.OPS.MUL.01",
+      "band": "std2",
+      "strand": "operations",
+      "title": { "en": "Multiply ideas", "ms": "Idea darab" },
+      "objective": {
+        "en": "See multiplication as equal groups.",
+        "ms": "Fahami darab sebagai kumpulan sama."
+      },
+      "estimateMinutes": 6,
+      "prerequisites": ["P2.NUM.1000.01"],
+      "lessonAsset": "lessons/P2.OPS.MUL.01.json",
+      "depth": "stub"
+    },
+    {
+      "id": "P2.TIME.01",
+      "band": "std2",
+      "strand": "measurement",
+      "title": { "en": "Clock basics", "ms": "Asas jam" },
+      "objective": {
+        "en": "Read hours and half-hours on an analogue clock.",
+        "ms": "Baca jam dan setengah jam pada jam analog."
+      },
+      "estimateMinutes": 5,
+      "prerequisites": ["P2.NUM.1000.01"],
+      "lessonAsset": "lessons/P2.TIME.01.json",
+      "depth": "stub"
+    },
+    {
+      "id": "P3.FRAC.EQUAL.01",
+      "band": "std3",
+      "strand": "fractions",
+      "kssrHint": "std3_fractions_equal_parts",
+      "title": { "en": "Equal parts", "ms": "Bahagian sama rata" },
+      "objective": {
+        "en": "Explain a fraction as equal parts of a whole; name 1/2, 1/3, 1/4.",
+        "ms": "Terangkan pecahan sebagai bahagian sama rata; namakan 1/2, 1/3, 1/4."
+      },
+      "estimateMinutes": 7,
+      "prerequisites": [],
+      "lessonAsset": "lessons/P3.FRAC.EQUAL.01.json",
+      "depth": "deep",
+      "misconceptions": [
+        "any_partition_is_fraction",
+        "larger_denominator_larger_piece",
+        "fraction_only_circles"
+      ]
+    },
+    {
+      "id": "P3.FRAC.UNIT.01",
+      "band": "std3",
+      "strand": "fractions",
+      "title": { "en": "Unit & non-unit fractions", "ms": "Pecahan unit & bukan unit" },
+      "objective": {
+        "en": "Name unit and simple non-unit fractions from models.",
+        "ms": "Namakan pecahan unit dan bukan unit mudah daripada model."
+      },
+      "estimateMinutes": 6,
+      "prerequisites": ["P3.FRAC.EQUAL.01"],
+      "lessonAsset": "lessons/P3.FRAC.UNIT.01.json",
+      "depth": "stub_interactive"
+    },
+    {
+      "id": "P3.OPS.MULDIV.01",
+      "band": "std3",
+      "strand": "operations",
+      "title": { "en": "Multiply & divide fluency", "ms": "Kelancaran darab & bahagi" },
+      "objective": {
+        "en": "Practise multiply/divide facts with story contexts.",
+        "ms": "Latih fakta darab/bahagi dengan konteks cerita."
+      },
+      "estimateMinutes": 6,
+      "prerequisites": [],
+      "lessonAsset": "lessons/P3.OPS.MULDIV.01.json",
+      "depth": "stub"
+    },
+    {
+      "id": "P3.DATA.PICTO.01",
+      "band": "std3",
+      "strand": "data",
+      "title": { "en": "Pictographs", "ms": "Piktograf" },
+      "objective": {
+        "en": "Read simple pictographs with a key.",
+        "ms": "Baca piktograf mudah dengan kunci."
+      },
+      "estimateMinutes": 5,
+      "prerequisites": ["P3.OPS.MULDIV.01"],
+      "lessonAsset": "lessons/P3.DATA.PICTO.01.json",
+      "depth": "stub"
+    }
+  ]
+}

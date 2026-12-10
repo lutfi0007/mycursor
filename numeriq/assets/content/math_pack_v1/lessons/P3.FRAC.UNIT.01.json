@@ -1,0 +1,69 @@
+{
+  "nodeId": "P3.FRAC.UNIT.01",
+  "depth": "stub_interactive",
+  "analogy": {
+    "en": "After fair cuts, we can name one piece or a few pieces of the same whole.",
+    "ms": "Selepas potongan adil, kita boleh namakan satu atau beberapa bahagian keseluruhan sama."
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "title": { "en": "More than one part", "ms": "Lebih daripada satu bahagian" },
+      "body": {
+        "en": "2/4 means two of four equal parts — still fair shares.",
+        "ms": "2/4 bermaksud dua daripada empat bahagian sama — masih kongsi adil."
+      }
+    },
+    {
+      "id": "mcq",
+      "type": "guided_try",
+      "title": { "en": "Name it", "ms": "Namakan" },
+      "prompt": {
+        "en": "Three equal parts shaded out of four. What fraction?",
+        "ms": "Tiga bahagian sama diwarnakan daripada empat. Apakah pecahan?"
+      },
+      "item": {
+        "type": "mcq",
+        "id": "three_fourths",
+        "choices": [
+          { "id": "a", "label": { "en": "1/4", "ms": "1/4" } },
+          { "id": "b", "label": { "en": "3/4", "ms": "3/4" } },
+          { "id": "c", "label": { "en": "4/3", "ms": "4/3" } }
+        ],
+        "correctId": "b"
+      }
+    },
+    {
+      "id": "exit",
+      "type": "exit_ticket",
+      "title": { "en": "Check", "ms": "Semak" },
+      "items": [
+        {
+          "type": "mcq",
+          "id": "unit_vs_non",
+          "prompt": {
+            "en": "Which is a unit fraction?",
+            "ms": "Yang manakah pecahan unit?"
+          },
+          "choices": [
+            { "id": "a", "label": { "en": "1/5", "ms": "1/5" } },
+            { "id": "b", "label": { "en": "3/5", "ms": "3/5" } },
+            { "id": "c", "label": { "en": "5/3", "ms": "5/3" } }
+          ],
+          "correctId": "a"
+        }
+      ]
+    }
+  ],
+  "wrapTips": {
+    "learned": {
+      "en": "Unit fractions have 1 on top; non-unit take more equal parts.",
+      "ms": "Pecahan unit ada 1 di atas; bukan unit mengambil lebih banyak bahagian sama."
+    },
+    "review": {
+      "en": "Always check the parts are equal before naming.",
+      "ms": "Sentiasa pastikan bahagian sama sebelum menamakan."
+    }
+  }
+}
