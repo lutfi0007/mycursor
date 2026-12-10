@@ -1,0 +1,17 @@
+{
+  "packId": "math_pack_v1",
+  "subject": "math",
+  "version": "1.0.0",
+  "localeDefault": "ms",
+  "locales": ["ms", "en"],
+  "title": {
+    "en": "Math Pack — Prasekolah to Standard 3",
+    "ms": "Pakej Matematik — Prasekolah hingga Tahun 3"
+  },
+  "bands": ["prasekolah", "std1", "std2", "std3"],
+  "assumption": "A1: Outline-level topics pending educator + DSKP validation before content lock.",
+  "educatorReview": {
+    "status": "sample_pattern",
+    "note": "MVP ships educator-reviewed content patterns (structure, misconceptions, glossary). Production lock requires DSKP code + two-educator approval."
+  }
+}

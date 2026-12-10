@@ -1,0 +1,71 @@
+{
+  "nodeId": "PSK.NUM.COUNT.01",
+  "depth": "stub_interactive",
+  "analogy": {
+    "en": "Kuih on a tray at open house — one kuih, one count; don't skip holes.",
+    "ms": "Kuih di dulang open house — satu kuih, satu kira; jangan langkau lubang."
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "title": { "en": "Counting kuih", "ms": "Mengira kuih" },
+      "body": {
+        "en": "Tap each kuih as you count so every one is counted once.",
+        "ms": "Ketuk setiap kuih semasa mengira supaya setiap satu dikira sekali."
+      },
+      "ttsKey": "psk_count_hook"
+    },
+    {
+      "id": "tap_count",
+      "type": "guided_try",
+      "title": { "en": "Tap to count", "ms": "Ketuk untuk kira" },
+      "prompt": {
+        "en": "There are kuih on the tray. How many?",
+        "ms": "Ada kuih di dulang. Berapa banyak?"
+      },
+      "item": {
+        "type": "tap_count",
+        "id": "count_7",
+        "targetCount": 7,
+        "hints": [
+          {
+            "en": "Say each number as you tap: satu, dua, tiga…",
+            "ms": "Sebut setiap nombor semasa ketuk: satu, dua, tiga…"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exit",
+      "type": "exit_ticket",
+      "title": { "en": "How many?", "ms": "Berapa?" },
+      "items": [
+        {
+          "type": "mcq",
+          "id": "count_exit",
+          "prompt": {
+            "en": "Which number matches a set of 5?",
+            "ms": "Nombor mana sepadan dengan set 5?"
+          },
+          "choices": [
+            { "id": "3", "label": { "en": "3", "ms": "3" } },
+            { "id": "5", "label": { "en": "5", "ms": "5" } },
+            { "id": "8", "label": { "en": "8", "ms": "8" } }
+          ],
+          "correctId": "5"
+        }
+      ]
+    }
+  ],
+  "wrapTips": {
+    "learned": {
+      "en": "Count each object once — one-to-one.",
+      "ms": "Kira setiap objek sekali — satu-ke-satu."
+    },
+    "review": {
+      "en": "Slow down if you skip or double-count.",
+      "ms": "Perlahan jika terlangkau atau kira dua kali."
+    }
+  }
+}

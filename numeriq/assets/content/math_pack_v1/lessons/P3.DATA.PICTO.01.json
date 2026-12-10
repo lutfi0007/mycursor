@@ -1,0 +1,74 @@
+{
+  "nodeId": "P3.DATA.PICTO.01",
+  "depth": "stub",
+  "analogy": {
+    "en": "A short local story hook for P3.DATA.PICTO.01.",
+    "ms": "Hook cerita tempatan ringkas untuk P3.DATA.PICTO.01."
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "title": { "en": "Let's begin", "ms": "Jom mula" },
+      "body": {
+        "en": "This is a seeded stub lesson proving multi-level paths. Full interactive depth ships first for Std 3 fractions.",
+        "ms": "Ini pelajaran stub untuk membuktikan laluan pelbagai aras. Interaktif mendalam dulu untuk pecahan Tahun 3."
+      }
+    },
+    {
+      "id": "practice",
+      "type": "guided_try",
+      "title": { "en": "Quick try", "ms": "Cuba pantas" },
+      "prompt": {
+        "en": "Choose the best answer to show you are ready.",
+        "ms": "Pilih jawapan terbaik untuk tunjukkan anda bersedia."
+      },
+      "item": {
+        "type": "mcq",
+        "id": "P3.DATA.PICTO.01_q1",
+        "choices": [
+          { "id": "a", "label": { "en": "I understand the idea", "ms": "Saya faham idea ini" } },
+          { "id": "b", "label": { "en": "I need more help", "ms": "Saya perlukan bantuan" } },
+          { "id": "c", "label": { "en": "Skip for now", "ms": "Langkau dulu" } }
+        ],
+        "correctId": "a",
+        "hints": [
+          {
+            "en": "Pick the option that matches how ready you feel — mastery grows with practice.",
+            "ms": "Pilih yang sepadan dengan kesediaan anda — penguasaan tumbuh dengan latihan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "exit",
+      "type": "exit_ticket",
+      "title": { "en": "Exit check", "ms": "Semak keluar" },
+      "items": [
+        {
+          "type": "mcq",
+          "id": "P3.DATA.PICTO.01_exit",
+          "prompt": {
+            "en": "Ready to continue the path?",
+            "ms": "Bersedia sambung laluan?"
+          },
+          "choices": [
+            { "id": "yes", "label": { "en": "Yes", "ms": "Ya" } },
+            { "id": "later", "label": { "en": "Later", "ms": "Nanti" } }
+          ],
+          "correctId": "yes"
+        }
+      ]
+    }
+  ],
+  "wrapTips": {
+    "learned": {
+      "en": "You explored a stub node for P3.DATA.PICTO.01.",
+      "ms": "Anda meneroka nod stub P3.DATA.PICTO.01."
+    },
+    "review": {
+      "en": "Return after the deep fractions sample for richer practice.",
+      "ms": "Kembali selepas sampel pecahan mendalam untuk latihan lebih kaya."
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "nodeId": "P3.FRAC.EQUAL.01",
+  "depth": "deep",
+  "analogy": {
+    "en": "Three siblings share one roti canai. If the cuts are not equal, who loses out? Let's make fair parts.",
+    "ms": "Tiga adik-beradik kongsi satu roti canai. Kalau potongan tak sama rata, siapa yang rugi? Jom buat bahagian yang adil."
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "title": { "en": "Fair share?", "ms": "Kongsi adil?" },
+      "body": {
+        "en": "Roti canai tastes best when everyone gets the same size piece.",
+        "ms": "Roti canai paling sedap bila semua dapat bahagian saiz sama."
+      },
+      "ttsKey": "p3_frac_hook"
+    },
+    {
+      "id": "model",
+      "type": "concept_model",
+      "title": { "en": "Equal parts of a whole", "ms": "Bahagian sama rata" },
+      "body": {
+        "en": "A fraction names equal parts of one whole. 1/2 means one of two equal parts.",
+        "ms": "Pecahan menamakan bahagian sama rata daripada satu keseluruhan. 1/2 bermaksud satu daripada dua bahagian sama."
+      },
+      "renderer": "bar_model_demo"
+    },
+    {
+      "id": "guided_sort",
+      "type": "guided_try",
+      "title": { "en": "Equal or not?", "ms": "Sama rata atau tidak?" },
+      "prompt": {
+        "en": "Tap the shapes that are split into equal parts.",
+        "ms": "Ketuk bentuk yang dibahagi kepada bahagian sama rata."
+      },
+      "item": {
+        "type": "multi_select",
+        "id": "sort_equal",
+        "choices": [
+          { "id": "a", "label": { "en": "Circle halves", "ms": "Bulatan dua bahagian" }, "equal": true },
+          { "id": "b", "label": { "en": "Uneven bar cut", "ms": "Bar potong tak sama" }, "equal": false },
+          { "id": "c", "label": { "en": "Rectangle thirds", "ms": "Segi empat tiga bahagian" }, "equal": true },
+          { "id": "d", "label": { "en": "Pizza with uneven slices", "ms": "Pizza hirisan tak sama" }, "equal": false }
+        ],
+        "correctIds": ["a", "c"],
+        "misconceptionOnWrong": "any_partition_is_fraction",
+        "hints": [
+          {
+            "en": "Equal means each piece is the same size — not just the same number of pieces.",
+            "ms": "Sama rata bermaksud setiap bahagian saiz sama — bukan sekadar bilangan bahagian sama."
+          }
+        ]
+      }
+    },
+    {
+      "id": "label_units",
+      "type": "guided_try",
+      "title": { "en": "Name the unit fraction", "ms": "Namakan pecahan unit" },
+      "prompt": {
+        "en": "This bar is split into 4 equal parts. One part is shaded. What fraction is shaded?",
+        "ms": "Bar ini dibahagi kepada 4 bahagian sama. Satu bahagian diwarnakan. Apakah pecahannya?"
+      },
+      "item": {
+        "type": "mcq",
+        "id": "unit_fourth",
+        "choices": [
+          { "id": "1", "label": { "en": "1/2", "ms": "1/2" } },
+          { "id": "2", "label": { "en": "1/3", "ms": "1/3" } },
+          { "id": "3", "label": { "en": "1/4", "ms": "1/4" } },
+          { "id": "4", "label": { "en": "4/1", "ms": "4/1" } }
+        ],
+        "correctId": "3",
+        "misconceptionOnWrong": "larger_denominator_larger_piece",
+        "hints": [
+          {
+            "en": "The bottom number (denominator) counts how many equal parts make the whole.",
+            "ms": "Nombor bawah (penyebut) mengira berapa bahagian sama yang membentuk keseluruhan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "manipulative",
+      "type": "independent_practice",
+      "title": { "en": "Build fair shares", "ms": "Bina kongsi adil" },
+      "prompt": {
+        "en": "Slide to split the roti into equal parts, then pick the matching fraction.",
+        "ms": "Leret untuk bahagikan roti kepada bahagian sama, lalu pilih pecahan yang sepadan."
+      },
+      "item": {
+        "type": "bar_split",
+        "id": "split_thirds",
+        "parts": 3,
+        "correctFraction": "1/3",
+        "fractionChoices": ["1/2", "1/3", "1/4"],
+        "hints": [
+          {
+            "en": "Three equal parts → each piece is one third.",
+            "ms": "Tiga bahagian sama → setiap bahagian ialah satu pertiga."
+          }
+        ]
+      }
+    },
+    {
+      "id": "explain",
+      "type": "independent_practice",
+      "title": { "en": "Why unfair?", "ms": "Mengapa tak adil?" },
+      "prompt": {
+        "en": "This bar is cut into two pieces of different sizes. Why is it not 1/2?",
+        "ms": "Bar ini dipotong dua bahagian saiz berbeza. Mengapa ia bukan 1/2?"
+      },
+      "item": {
+        "type": "explain_choice",
+        "id": "why_unfair",
+        "choices": [
+          {
+            "id": "r1",
+            "label": {
+              "en": "Because the pieces are not equal in size",
+              "ms": "Kerana bahagian tidak sama saiz"
+            }
+          },
+          {
+            "id": "r2",
+            "label": {
+              "en": "Because fractions only work on circles",
+              "ms": "Kerana pecahan hanya untuk bulatan"
+            }
+          },
+          {
+            "id": "r3",
+            "label": {
+              "en": "Because there must be three pieces",
+              "ms": "Kerana mesti ada tiga bahagian"
+            }
+          }
+        ],
+        "correctId": "r1",
+        "misconceptionOnWrong": "fraction_only_circles"
+      }
+    },
+    {
+      "id": "exit",
+      "type": "exit_ticket",
+      "title": { "en": "Quick check", "ms": "Semak pantas" },
+      "items": [
+        {
+          "type": "mcq",
+          "id": "exit_half",
+          "prompt": {
+            "en": "Which shows 1/2 as equal parts?",
+            "ms": "Yang manakah menunjukkan 1/2 sebagai bahagian sama rata?"
+          },
+          "choices": [
+            { "id": "a", "label": { "en": "Two equal halves", "ms": "Dua bahagian sama" } },
+            { "id": "b", "label": { "en": "Two uneven pieces", "ms": "Dua bahagian tak sama" } },
+            { "id": "c", "label": { "en": "Three equal parts", "ms": "Tiga bahagian sama" } }
+          ],
+          "correctId": "a"
+        },
+        {
+          "type": "mcq",
+          "id": "exit_third",
+          "prompt": {
+            "en": "One equal part of a whole split into 3 is…",
+            "ms": "Satu bahagian sama daripada keseluruhan dibahagi 3 ialah…"
+          },
+          "choices": [
+            { "id": "a", "label": { "en": "1/2", "ms": "1/2" } },
+            { "id": "b", "label": { "en": "1/3", "ms": "1/3" } },
+            { "id": "c", "label": { "en": "3/1", "ms": "3/1" } }
+          ],
+          "correctId": "b"
+        },
+        {
+          "type": "mcq",
+          "id": "exit_fourth",
+          "prompt": {
+            "en": "True or false: a larger denominator always means a larger piece.",
+            "ms": "Benar atau palsu: penyebut lebih besar sentiasa bermaksud bahagian lebih besar."
+          },
+          "choices": [
+            { "id": "t", "label": { "en": "True", "ms": "Benar" } },
+            { "id": "f", "label": { "en": "False", "ms": "Palsu" } }
+          ],
+          "correctId": "f",
+          "misconceptionOnWrong": "larger_denominator_larger_piece"
+        }
+      ]
+    }
+  ],
+  "remedial": {
+    "note": {
+      "en": "Stay concrete with bars and food; delay symbols; same-shape wholes.",
+      "ms": "Kekal konkret dengan bar dan makanan; tangguh simbol; keseluruhan bentuk sama."
+    }
+  },
+  "challenge": {
+    "note": {
+      "en": "Same fraction on different shapes; compare 1/3 vs 1/4 with models.",
+      "ms": "Pecahan sama pada bentuk berbeza; banding 1/3 vs 1/4 dengan model."
+    }
+  },
+  "wrapTips": {
+    "learned": {
+      "en": "Fractions need equal parts. 1/2, 1/3, 1/4 name one equal piece of a whole.",
+      "ms": "Pecahan memerlukan bahagian sama rata. 1/2, 1/3, 1/4 menamakan satu bahagian sama."
+    },
+    "review": {
+      "en": "If pieces are unequal, it is not a fair fraction of the whole.",
+      "ms": "Jika bahagian tak sama, itu bukan pecahan adil daripada keseluruhan."
+    }
+  }
+}
